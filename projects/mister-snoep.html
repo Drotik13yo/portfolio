@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Mister Snoep PHP and MySQL school project by Kateryna Zadorozhnyuk."
+    >
+
+    <title>
+        Mister Snoep Webshop — Kateryna Zadorozhnyuk
+    </title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+<div class="site-shell">
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar__top">
+
+            <a
+                class="brand"
+                href="../index.html#home"
+                aria-label="Go to home"
+            >
+                <span class="brand__name">
+                    KATERYNA
+                </span>
+
+                <span class="brand__role">
+                    STUDENT SOFTWARE DEVELOPER
+                </span>
+            </a>
+
+            <nav class="nav" aria-label="Main navigation">
+
+                <a
+                    class="nav__link"
+                    href="../index.html#home"
+                >
+                    <span class="nav__icon">⌂</span>
+                    <span>Home</span>
+                </a>
+
+                <a
+                    class="nav__link"
+                    href="../index.html#about"
+                >
+                    <span class="nav__icon">●</span>
+                    <span>About</span>
+                </a>
+
+                <a
+                    class="nav__link"
+                    href="../index.html#skills"
+                >
+                    <span class="nav__icon">&lt;/&gt;</span>
+                    <span>Skills</span>
+                </a>
+
+                <a
+                    class="nav__link active"
+                    href="../index.html#projects"
+                >
+                    <span class="nav__icon">▰</span>
+                    <span>Projects</span>
+                </a>
+
+                <a
+                    class="nav__link"
+                    href="../index.html#experience"
+                >
+                    <span class="nav__icon">▣</span>
+                    <span>Experience</span>
+                </a>
+
+                <a
+                    class="nav__link"
+                    href="../index.html#education"
+                >
+                    <span class="nav__icon">◆</span>
+                    <span>Education</span>
+                </a>
+
+                <a
+                    class="nav__link"
+                    href="../index.html#contact"
+                >
+                    <span class="nav__icon">✉</span>
+                    <span>Contact</span>
+                </a>
+
+            </nav>
+        </div>
+
+        <div class="sidebar__bottom">
+
+            <div
+                class="socials"
+                aria-label="Social links"
+            >
+
+                <a
+                    href="https://github.com/Drotik13yo"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub"
+                >
+                    GH
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/kateryna-zadorozhnyuk/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                >
+                    in
+                </a>
+
+                <a
+                    href="mailto:k234789.cat@gmail.com"
+                    aria-label="Email"
+                >
+                    ✉
+                </a>
+
+            </div>
+
+            <a
+                class="button button--outline button--full"
+                href="../assets/KaterynaZadorozhnyukCV.pdf"
+                download
+            >
+                <span>↓</span>
+                Download CV
+            </a>
+
+        </div>
+    </aside>
+
+    <main class="main project-page">
+
+        <button
+            class="menu-button"
+            id="menuButton"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <a
+            class="project-back"
+            href="../index.html#projects"
+        >
+            ← Back to projects
+        </a>
+
+        <section class="project-hero panel">
+
+            <p class="eyebrow">
+                School Project
+            </p>
+
+            <h1>
+                Mister Snoep Webshop
+            </h1>
+
+            <p class="project-lead">
+                A school webshop project built with PHP and MySQL.
+                Users can browse products, open product pages,
+                add items to a cart and submit reviews.
+            </p>
+
+            <div class="project-page__actions">
+
+                <a
+                    class="button button--primary"
+                    href="https://github.com/Drotik13yo/webshop1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    View code →
+                </a>
+
+                <span
+                    class="button button--outline
+                           project-demo-disabled"
+                    aria-disabled="true"
+                >
+                    PHP application
+                </span>
+
+            </div>
+        </section>
+
+        <section class="project-details panel">
+
+            <div>
+                <p class="eyebrow">
+                    Overview
+                </p>
+
+                <h2>
+                    About the project
+                </h2>
+            </div>
+
+            <div>
+                <p>
+                    Mister Snoep was created during a school project.
+                    The goal was to build a multi-page webshop and
+                    connect it to a MySQL database.
+                </p>
+
+                <p>
+                    Product data, reviews and cart information are
+                    loaded and saved with PHP.
+                </p>
+            </div>
+
+        </section>
+
+        <div class="project-cover project-cover--snoep">
+
+            <img
+                src="../assets/projects/mister-snoep-home.png"
+                alt="Mister Snoep webshop homepage"
+            >
+
+        </div>
+
+        <section class="project-feature panel">
+
+            <div>
+                <p class="eyebrow">
+                    Feature
+                </p>
+
+                <h2>
+                    Product catalogue
+                </h2>
+
+                <p>
+                    Products are loaded from the database and shown
+                    as cards. Each card contains an image, name,
+                    price and rating.
+                </p>
+            </div>
+
+            <img
+                src="../assets/projects/mister-snoep-catalog.png"
+                alt="Mister Snoep product catalogue"
+            >
+
+        </section>
+
+        <section
+            class="project-feature
+                   project-feature--reverse
+                   panel"
+        >
+
+            <div>
+                <p class="eyebrow">
+                    Feature
+                </p>
+
+                <h2>
+                    Product pages
+                </h2>
+
+                <p>
+                    Each product has its own page with an image,
+                    name, price and Add to Cart button.
+                </p>
+            </div>
+
+            <img
+                src="../assets/projects/mister-snoep-product.png"
+                alt="Mister Snoep product page"
+            >
+
+        </section>
+
+        <section class="project-feature panel">
+
+            <div>
+                <p class="eyebrow">
+                    Feature
+                </p>
+
+                <h2>
+                    Product reviews
+                </h2>
+
+                <p>
+                    Visitors can enter their name, select a rating
+                    and write a comment. Reviews are saved in MySQL
+                    and stay visible after the page is refreshed.
+                </p>
+            </div>
+
+            <img
+                src="../assets/projects/mister-snoep-reviews.png"
+                alt="Mister Snoep review form"
+            >
+
+        </section>
+
+        <section
+            class="project-feature
+                   project-feature--reverse
+                   panel"
+        >
+
+            <div>
+                <p class="eyebrow">
+                    Feature
+                </p>
+
+                <h2>
+                    Shopping cart
+                </h2>
+
+                <p>
+                    The cart shows selected products, prices and
+                    quantities. Users can remove products and see
+                    the total price.
+                </p>
+            </div>
+
+            <img
+                src="../assets/projects/mister-snoep-cart.png"
+                alt="Mister Snoep shopping cart"
+            >
+
+        </section>
+
+        <section class="project-details panel">
+
+            <div>
+                <p class="eyebrow">
+                    My work
+                </p>
+
+                <h2>
+                    What I worked on
+                </h2>
+            </div>
+
+            <ul class="project-list">
+                <li>
+                    Building the webshop pages and navigation.
+                </li>
+
+                <li>
+                    Creating the visual design.
+                </li>
+
+                <li>
+                    Connecting PHP to MySQL.
+                </li>
+
+                <li>
+                    Loading products from the database.
+                </li>
+
+                <li>
+                    Adding products to the shopping cart.
+                </li>
+
+                <li>
+                    Calculating the cart total.
+                </li>
+
+                <li>
+                    Saving and displaying product reviews.
+                </li>
+            </ul>
+
+        </section>
+
+        <section class="project-details panel">
+
+            <div>
+                <p class="eyebrow">
+                    Technology
+                </p>
+
+                <h2>
+                    Technologies used
+                </h2>
+            </div>
+
+            <div class="skill-list">
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>MySQLi</span>
+                <span>PDO</span>
+                <span>XAMPP</span>
+                <span>phpMyAdmin</span>
+                <span>Git</span>
+                <span>GitHub</span>
+            </div>
+
+        </section>
+
+        <section class="project-details panel">
+
+            <div>
+                <p class="eyebrow">
+                    Reflection
+                </p>
+
+                <h2>
+                    What I learned
+                </h2>
+            </div>
+
+            <ul class="project-list">
+                <li>
+                    Connecting PHP to a MySQL database.
+                </li>
+
+                <li>
+                    Reading and saving database records.
+                </li>
+
+                <li>
+                    Working with HTML forms.
+                </li>
+
+                <li>
+                    Using prepared statements.
+                </li>
+
+                <li>
+                    Organising a PHP project into different files.
+                </li>
+
+                <li>
+                    Testing the project with XAMPP.
+                </li>
+            </ul>
+
+        </section>
+
+        <nav
+            class="project-navigation panel"
+            aria-label="Project navigation"
+        >
+
+            <a
+                class="project-navigation__card"
+                href="animals-quiz.html"
+            >
+                <span class="project-navigation__label">
+                    Project 01
+                </span>
+
+                <strong>
+                    Animals Quiz Game
+                </strong>
+
+                <span class="project-navigation__arrow">
+                    ←
+                </span>
+            </a>
+
+            <div
+                class="project-navigation__card
+                       project-navigation__card--current"
+            >
+                <span class="project-navigation__label">
+                    Current project
+                </span>
+
+                <strong>
+                    Mister Snoep Webshop
+                </strong>
+
+                <span class="project-navigation__current">
+                    Viewing
+                </span>
+            </div>
+
+            <a
+                class="project-navigation__card"
+                href="text-adventure.html"
+            >
+                <span class="project-navigation__label">
+                    Project 03
+                </span>
+
+                <strong>
+                    C# Text Adventure
+                </strong>
+
+                <span class="project-navigation__arrow">
+                    →
+                </span>
+            </a>
+
+        </nav>
+
+    </main>
+</div>
+
+<script src="../script.js"></script>
+</body>
+</html>

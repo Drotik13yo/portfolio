@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="C# Text Adventure project by Kateryna Zadorozhnyuk.">
+    <title>C# Text Adventure — Kateryna Zadorozhnyuk</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+<div class="site-shell">
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar__top">
+            <a class="brand" href="../index.html#home" aria-label="Go to home">
+                <span class="brand__name">KATERYNA</span>
+                <span class="brand__role">STUDENT SOFTWARE DEVELOPER</span>
+            </a>
+
+            <nav class="nav" aria-label="Main navigation">
+                <a class="nav__link" href="../index.html#home">
+                    <span class="nav__icon">⌂</span><span>Home</span>
+                </a>
+                <a class="nav__link" href="../index.html#about">
+                    <span class="nav__icon">●</span><span>About</span>
+                </a>
+                <a class="nav__link" href="../index.html#skills">
+                    <span class="nav__icon">&lt;/&gt;</span><span>Skills</span>
+                </a>
+                <a class="nav__link active" href="../index.html#projects">
+                    <span class="nav__icon">▰</span><span>Projects</span>
+                </a>
+                <a class="nav__link" href="../index.html#experience">
+                    <span class="nav__icon">▣</span><span>Experience</span>
+                </a>
+                <a class="nav__link" href="../index.html#education">
+                    <span class="nav__icon">◆</span><span>Education</span>
+                </a>
+                <a class="nav__link" href="../index.html#contact">
+                    <span class="nav__icon">✉</span><span>Contact</span>
+                </a>
+            </nav>
+        </div>
+
+        <div class="sidebar__bottom">
+            <div class="socials" aria-label="Social links">
+                <a href="https://github.com/Drotik13yo"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="GitHub">GH</a>
+
+                <a href="https://www.linkedin.com/in/kateryna-zadorozhnyuk/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="LinkedIn">in</a>
+
+                <a href="mailto:k234789.cat@gmail.com"
+                   aria-label="Email">✉</a>
+            </div>
+
+            <a class="button button--outline button--full"
+               href="../assets/KaterynaZadorozhnyukCV.pdf"
+               download>
+                <span>↓</span> Download CV
+            </a>
+        </div>
+    </aside>
+
+    <main class="main project-page">
+
+        <button class="menu-button"
+                id="menuButton"
+                type="button"
+                aria-label="Open menu"
+                aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <a class="project-back" href="../index.html#projects">
+            ← Back to projects
+        </a>
+
+        <section class="project-hero panel">
+            <p class="eyebrow">C# Console Application</p>
+            <h1>C# Text Adventure</h1>
+
+            <p class="project-lead">
+                A command-line adventure game developed in C#.
+                I started with code provided by our teacher and expanded it
+                with new rooms, commands, items, health, inventory and an ending.
+            </p>
+
+            <div class="project-page__actions">
+                <a class="button button--primary"
+                   href="https://github.com/Drotik13yo/ZuulProject"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View code →
+                </a>
+            </div>
+        </section>
+
+        <section class="adventure-demo panel">
+            <div class="adventure-demo__header">
+                <div>
+                    <p class="eyebrow">Interactive demo</p>
+                    <h2>Try the game</h2>
+                </div>
+
+                <button class="adventure-demo__reset"
+                        id="adventureReset"
+                        type="button">
+                    Restart game
+                </button>
+            </div>
+
+            <div class="adventure-terminal"
+                 id="adventureTerminal"
+                 aria-live="polite">
+
+                <div class="adventure-terminal__output"
+                     id="adventureOutput"></div>
+
+                <form class="adventure-terminal__form"
+                      id="adventureForm">
+
+                    <label class="adventure-terminal__prompt"
+                           for="adventureInput">&gt;</label>
+
+                    <input id="adventureInput"
+                           type="text"
+                           autocomplete="off"
+                           spellcheck="false"
+                           placeholder="Type a command..."
+                           aria-label="Enter a game command">
+
+                    <button type="submit">Enter</button>
+                </form>
+            </div>
+
+            <div class="adventure-demo__commands">
+                <span>Available commands:</span>
+                <div class="adventure-demo__command-list"
+                     id="adventureCommandList"></div>
+            </div>
+
+            <p class="adventure-demo__note">
+                This JavaScript demo recreates the logic of the original
+                C# console application so it can be played in a browser.
+            </p>
+        </section>
+
+        <section class="project-details panel">
+            <div>
+                <p class="eyebrow">Overview</p>
+                <h2>About the project</h2>
+            </div>
+
+            <div>
+                <p>
+                    We received the basic game code from our teacher.
+                    It already included the main game loop, simple rooms,
+                    movement and basic commands.
+                </p>
+
+                <p>
+                    My task was to continue working with this code and add
+                    new classes, commands and game mechanics. This helped me
+                    practise reading and extending an existing codebase.
+                </p>
+            </div>
+        </section>
+
+        <section class="project-details panel">
+            <div>
+                <p class="eyebrow">Gameplay</p>
+                <h2>How the game works</h2>
+            </div>
+
+            <div>
+                <p>
+                    The player starts outside a university and moves between
+                    rooms by typing commands such as
+                    <strong>go south</strong> or <strong>go up</strong>.
+                </p>
+
+                <p>
+                    While exploring, the player loses health, finds items
+                    and manages a backpack with a weight limit. Items can be
+                    picked up, dropped and used.
+                </p>
+
+                <p>
+                    To finish the game, the player must find a key, solve a
+                    riddle, collect an amulet and use it in the portal room.
+                </p>
+            </div>
+        </section>
+
+        <section class="project-details panel">
+            <div>
+                <p class="eyebrow">My work</p>
+                <h2>What I added</h2>
+            </div>
+
+            <ul class="project-list">
+                <li>New rooms and exits, including up and down.</li>
+                <li>The Player, Item and Inventory classes.</li>
+                <li>Health and hunger damage while moving.</li>
+                <li>A backpack with a maximum weight.</li>
+                <li>The look, status, items and inventory commands.</li>
+                <li>The take, drop and use commands.</li>
+                <li>Items with different effects.</li>
+                <li>A riddle, an amulet and a winning ending.</li>
+            </ul>
+        </section>
+
+        <section class="project-details panel">
+            <div>
+                <p class="eyebrow">Technology</p>
+                <h2>Technologies used</h2>
+            </div>
+
+            <div class="skill-list">
+                <span>C#</span>
+                <span>.NET</span>
+                <span>OOP</span>
+                <span>Dictionary</span>
+                <span>Visual Studio Code</span>
+                <span>Git</span>
+                <span>GitHub</span>
+            </div>
+        </section>
+
+        <section class="project-details panel">
+            <div>
+                <p class="eyebrow">Reflection</p>
+                <h2>What I learned</h2>
+            </div>
+
+            <ul class="project-list">
+                <li>Reading and understanding existing code.</li>
+                <li>Adding features without breaking the original program.</li>
+                <li>Working with classes, objects and methods.</li>
+                <li>Using dictionaries to store rooms and items.</li>
+                <li>Processing commands entered in the terminal.</li>
+                <li>Sharing data between different classes.</li>
+                <li>Testing and debugging a multi-file C# project.</li>
+            </ul>
+        </section>
+
+        <nav class="project-navigation panel"
+             aria-label="Project navigation">
+
+            <a class="project-navigation__card"
+               href="animals-quiz.html">
+                <span class="project-navigation__label">Project 01</span>
+                <strong>Animals Quiz Game</strong>
+                <span class="project-navigation__arrow">←</span>
+            </a>
+
+            <a class="project-navigation__card"
+               href="mister-snoep.html">
+                <span class="project-navigation__label">Project 02</span>
+                <strong>Mister Snoep Webshop</strong>
+                <span class="project-navigation__arrow">←</span>
+            </a>
+
+            <div class="project-navigation__card
+                        project-navigation__card--current">
+                <span class="project-navigation__label">Current project</span>
+                <strong>C# Text Adventure</strong>
+                <span class="project-navigation__current">Viewing</span>
+            </div>
+        </nav>
+
+    </main>
+</div>
+
+<script src="../demos/text-adventure/script.js"></script>
+<script src="../script.js"></script>
+</body>
+</html>

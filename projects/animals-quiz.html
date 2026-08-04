@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Animals Quiz Game project by Kateryna Zadorozhnyuk."
+    >
+
+    <title>Animals Quiz Game — Kateryna Zadorozhnyuk</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="site-shell">
+
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar__top">
+
+                <a
+                    class="brand"
+                    href="../index.html#home"
+                    aria-label="Go to home"
+                >
+                    <span class="brand__name">KATERYNA</span>
+                    <span class="brand__role">
+                        STUDENT SOFTWARE DEVELOPER
+                    </span>
+                </a>
+
+                <nav class="nav" aria-label="Main navigation">
+
+                    <a class="nav__link" href="../index.html#home">
+                        <span class="nav__icon">⌂</span>
+                        <span>Home</span>
+                    </a>
+
+                    <a class="nav__link" href="../index.html#about">
+                        <span class="nav__icon">●</span>
+                        <span>About</span>
+                    </a>
+
+                    <a class="nav__link" href="../index.html#skills">
+                        <span class="nav__icon">&lt;/&gt;</span>
+                        <span>Skills</span>
+                    </a>
+
+                    <a
+                        class="nav__link active"
+                        href="../index.html#projects"
+                    >
+                        <span class="nav__icon">▰</span>
+                        <span>Projects</span>
+                    </a>
+
+                    <a class="nav__link" href="../index.html#experience">
+                        <span class="nav__icon">▣</span>
+                        <span>Experience</span>
+                    </a>
+
+                    <a class="nav__link" href="../index.html#education">
+                        <span class="nav__icon">◆</span>
+                        <span>Education</span>
+                    </a>
+
+                    <a class="nav__link" href="../index.html#contact">
+                        <span class="nav__icon">✉</span>
+                        <span>Contact</span>
+                    </a>
+
+                </nav>
+            </div>
+
+            <div class="sidebar__bottom">
+
+                <div class="socials" aria-label="Social links">
+                    <a
+                        href="https://github.com/Drotik13yo"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="GitHub"
+                    >
+                        GH
+                    </a>
+
+                    <a
+                        href="https://www.linkedin.com/in/kateryna-zadorozhnyuk/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="LinkedIn"
+                    >
+                        in
+                    </a>
+
+                    <a
+                        href="mailto:k234789.cat@gmail.com"
+                        aria-label="Email"
+                    >
+                        ✉
+                    </a>
+                </div>
+
+                <a
+                    class="button button--outline button--full"
+                    href="../assets/KaterynaZadorozhnyukCV.pdf"
+                    download
+                >
+                    <span>↓</span>
+                    Download CV
+                </a>
+
+            </div>
+        </aside>
+
+        <main class="main project-page">
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                aria-label="Open menu"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a
+                class="project-back"
+                href="../index.html#projects"
+            >
+                ← Back to projects
+            </a>
+            
+        <section class="project-hero panel">
+            <p class="eyebrow">Web Application</p>
+
+            <h1>Animals Quiz Game</h1>
+
+            <p class="project-lead">
+                A JavaScript quiz game created to practise vocabulary,
+                DOM manipulation and interactive user feedback.
+            </p>
+
+            <div class="project-page__actions">
+                <a
+                    class="button button--primary"
+                    href="../demos/animals-quiz/index.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Try the project →
+                </a>
+
+                <a
+                    class="button button--outline"
+                    href="https://github.com/Drotik13yo/memory-game"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    View code
+                </a>
+            </div>
+        </section>
+
+        <section class="project-details panel">
+            <div>
+                <p class="eyebrow">Overview</p>
+                <h2>About the project</h2>
+            </div>
+
+            <p>
+                Animals Quiz Game is an interactive browser game where
+                users translate animal names from English into Dutch.
+                Each question contains four possible answers and gives
+                immediate feedback after the user makes a choice.
+            </p>
+        </section>
+
+        <div class="project-cover">
+            <img
+                src="../assets/quiz-cover.png"
+                alt="Animals Quiz Game interface"
+            >
+        </div>
+
+        <section class="project-feature panel">
+            <div>
+                <p class="eyebrow">Feature</p>
+                <h2>Interactive questions</h2>
+
+                <p>
+                    The application presents one question at a time,
+                    checks the selected answer and updates the score and
+                    progress throughout the quiz.
+                </p>
+            </div>
+
+            <img
+                src="../assets/quiz-question.png"
+                alt="Question screen in the Animals Quiz Game"
+            >
+        </section>
+
+        <section class="project-feature project-feature--reverse panel">
+            <div>
+                <p class="eyebrow">Feature</p>
+                <h2>Progress and feedback</h2>
+
+                <p>
+                    Users receive feedback after every answer and can see
+                    their progress before reaching the final result.
+                </p>
+            </div>
+
+            <img
+                src="../assets/quiz-result.png"
+                alt="Result screen in the Animals Quiz Game"
+            >
+        </section>
+
+        <section class="project-details panel">
+            <div>
+                <p class="eyebrow">Technology</p>
+                <h2>Technologies used</h2>
+            </div>
+
+            <div class="skill-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+        </section>
+
+        <section class="project-details panel">
+            <div>
+                <p class="eyebrow">Reflection</p>
+                <h2>What I learned</h2>
+            </div>
+
+            <ul class="project-list">
+                <li>Working with JavaScript arrays and objects.</li>
+                <li>Updating page content through the DOM.</li>
+                <li>Checking answers and calculating scores.</li>
+                <li>Creating feedback and progress indicators.</li>
+            </ul>
+        </section>
+
+        <section class="project-details panel">
+            <div>
+                <p class="eyebrow">Next steps</p>
+                <h2>What could be improved</h2>
+            </div>
+
+            <ul class="project-list">
+                <li>Add more vocabulary categories and difficulty levels.</li>
+                <li>Save high scores in local storage.</li>
+                <li>Add sound effects and smoother animations.</li>
+                <li>Improve accessibility and keyboard controls.</li>
+                <li>Add a language-selection option.</li>
+            </ul>
+        </section>
+
+        <section class="project-details panel">
+            <div>
+                <p class="eyebrow">Future use</p>
+                <h2>How it could develop</h2>
+            </div>
+
+            <p>
+                The project could be expanded into a larger educational
+                platform for practising vocabulary in different languages
+                and subjects.
+            </p>
+        </section>
+        <nav
+            class="project-navigation panel"
+            aria-label="Project navigation"
+        >
+            <div
+                class="project-navigation__card
+                    project-navigation__card--current"
+            >
+                <span class="project-navigation__label">
+                    Current project
+                </span>
+
+                <strong>
+                    Animals Quiz Game
+                </strong>
+
+                <span class="project-navigation__current">
+                    Viewing
+                </span>
+            </div>
+
+            <a
+                class="project-navigation__card"
+                href="mister-snoep.html"
+            >
+                <span class="project-navigation__label">
+                    Project 02
+                </span>
+
+                <strong>
+                    Mister Snoep Webshop
+                </strong>
+
+                <span class="project-navigation__arrow">
+                    →
+                </span>
+            </a>
+
+            <a
+                class="project-navigation__card"
+                href="text-adventure.html"
+            >
+                <span class="project-navigation__label">
+                    Project 03
+                </span>
+
+                <strong>
+                    C# Text Adventure
+                </strong>
+
+                <span class="project-navigation__arrow">
+                    →
+                </span>
+            </a>
+        </nav>
+        </main>
+    </div>
+
+
+    <script src="../script.js"></script>
+</body>
+
+</html>
